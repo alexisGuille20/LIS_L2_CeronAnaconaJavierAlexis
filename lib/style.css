@@ -1,0 +1,44 @@
+body {
+  color: #610161;/* Color de texto púrpura */
+  font-family: Arial, Helvetica, sans-serif; /* Fuente legible y común */
+}
+div{
+  gap: 5px;/* Espacio entre elementos dentro del div */
+  border-radius: 10px;/* Bordes redondeados */
+}
+img{
+  width: auto;/* Ancho automático para mantener la proporción */
+  height: 90px;/* Altura fija de 90 píxeles */
+}
+#grid-container{
+  display: grid;/* Uso de grid layout */
+  grid-template-columns: 33% 33% 33%;/* Tres columnas iguales */
+}
+#div-header{
+  display: grid;
+  grid-template-columns: 25% 75%;
+  text-align: center;/* Alineación del texto al centro */
+}
+h1, #title-footer{/* Estilo para el título principal y el título del pie de página */
+  text-align: center;
+}
+#div-footer{
+  background-color: #f0f09f;/* Color de fondo en formato hexadecimal */
+}
+.text-center, .text-right, .text-left{
+  padding: 10px; /* Espacio interno */
+  border: 1px solid #5c5c5c; /* Borde de 2px, color gris oscuro */
+}
+.text-center {
+  text-align: center;
+  background-color: #d5f991 ;
+}
+.text-right {
+  text-align: right;/* Alineación del texto a la derecha */
+  background-color: #d64881 ;
+}
+.text-left {
+  text-align: left;/* Alineación del texto a la izquierda */
+  background-color: #A7C7E7 ;
+
+}
